@@ -230,5 +230,6 @@ let start = nl.startsWith('az') ? 'az' : nl.startsWith('ru') ? 'ru' : 'en';
 try{ start = localStorage.getItem('lang') || start; }catch(e){}
 render(start);
 </script>
+<script src="fx.js" defer></script>
 </body>
 </html>
